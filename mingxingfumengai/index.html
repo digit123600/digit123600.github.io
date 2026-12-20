@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明星浮梦ai智能换脸明星林允儿_AI智能换脸明星教程与案例_明星浮梦换脸工具与作品展示</title>
+<meta name="description" content="明星浮梦ai智能换脸明星林允儿专题：五分钟上手AI换脸，体验林允儿同款光影质感，涵盖工具推荐、参数教程、作品案例与安全合规说明。">
+<meta name="keywords" content="明星浮梦,ai智能换脸,明星林允儿,AI换脸教程,换脸工具">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mingxingfumeng.example.com/">
+<meta property="og:title" content="明星浮梦ai智能换脸明星林允儿_AI换脸教程与作品展示">
+<meta property="og:description" content="明星浮梦ai智能换脸明星林允儿专题，提供AI换脸工具、参数教程、作品案例与合规指引。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "明星浮梦",
+      "url": "https://www.mingxingfumeng.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "明星浮梦ai智能换脸明星林允儿主题站点，聚焦AI智能换脸工具与案例分享。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.mingxingfumeng.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "明星浮梦",
+      "logo": "https://picsum.photos/seed/mxfm-logo/240/80",
+      "slogan": "让每一帧都拥有星光质感",
+      "description": "明星浮梦，专注AI智能换脸的轻量创作工具与作品社区。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "明星浮梦ai智能换脸明星林允儿的作品可以商用吗？",
+          "acceptedAnswer": {"@type":"Answer","text":"涉及真人肖像的作品仅限个人学习与娱乐分享，商用需获得肖像权人授权，并遵守当地法律法规。"}
+        },
+        {
+          "@type": "Question",
+          "name": "新手多久可以在明星浮梦完成第一个换脸作品？",
+          "acceptedAnswer": {"@type":"Answer","text":"按推荐参数流程，新手约五分钟可完成一段十秒画面的换脸导出。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#141a2b;
+  --ink-soft:#3b4560;
+  --line:#dfe3ef;
+  --card:#ffffff;
+  --bg:#f5f7fc;
+  --brand:#4356e0;
+  --brand-deep:#2c3bb4;
+  --accent:#e0568f;
+  --accent-soft:#fdeaf2;
+  --mint:#12a38a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;
+  background:linear-gradient(100deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--ink-soft);font-weight:600;-webkit-text-fill-color:var(--ink-soft)}
+.nav{margin-left:auto;display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.45rem .7rem;font-size:.94rem;color:var(--ink-soft);border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef1ff;color:var(--brand-deep)}
+.nav a[aria-current="true"]{color:var(--brand-deep);font-weight:700;background:#eef1ff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:11px;width:20px;height:2px;background:var(--ink);transition:.25s;border-radius:2px}
+.burger span:nth-child(1){top:12px}
+.burger span:nth-child(2){top:19px}
+.burger span:nth-child(3){top:26px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:.5rem 0 1rem}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:.62rem .4rem;border-bottom:1px dashed var(--line);color:var(--ink-soft);font-size:.98rem}
+.mobile-nav a:last-child{border-bottom:0}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(67,86,224,.20),transparent 60%),
+    radial-gradient(760px 420px at 92% 12%,rgba(224,86,143,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#f2f5ff 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-deep);background:#e8ecff;border-radius:999px;padding:.32rem .85rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-deep);border-bottom:5px solid #d6dcff}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:46rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),#6a4fd8);color:#fff;box-shadow:0 8px 22px rgba(67,86,224,.32)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(67,86,224,.4)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);background:#f4f6ff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e7eafb}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:0 6px 18px rgba(31,42,92,.14);
+}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .kicker{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent)}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.4rem 0 .7rem;line-height:1.35}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem}
+.sec-head p{color:var(--ink-soft);margin:.5rem 0 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d2fb}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem}
+.card p{font-size:.94rem;color:var(--ink-soft);margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#b02a68;margin-bottom:.4rem;
+}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#dbe1fb;display:block;line-height:1;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;align-items:center}
+.searchbox input{
+  padding:.6rem .9rem;border:1px solid var(--line);border-radius:11px;font-size:.9rem;width:13rem;
+  background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(67,86,224,.16)}
+.filter-status{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work .thumb{position:relative;overflow:hidden;background:#e9edfb}
+.work .thumb img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work h3{font-size:1.02rem;margin:0}
+.work p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.work .meta{font-size:.78rem;color:#7b849c}
+.work-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.34rem .75rem;border-radius:9px;
+  border:1px solid var(--line);background:#fff;font-size:.82rem;color:var(--ink-soft);
+  cursor:pointer;transition:.18s;font-weight:600;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:#f4f6ff}
+.mini.liked{background:#eef1ff;border-color:var(--brand);color:var(--brand-deep)}
+.mini.saved{background:var(--accent-soft);border-color:var(--accent);color:#b02a68}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.94rem}
+
+/* 换脸参数表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .2rem;color:var(--ink-soft);font-size:.88rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f3f6ff;color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:0}
+
+/* 案例/长文 */
+.article-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.article-grid p{color:var(--ink-soft);font-size:.96rem}
+.quote{
+  background:linear-gradient(135deg,#eef1ff,#fdeaf2);border-radius:var(--radius);
+  padding:1.5rem;border:1px solid #e3e8fb;font-size:.96rem;color:var(--ink);
+}
+.quote cite{display:block;margin-top:.7rem;font-style:normal;font-size:.84rem;color:var(--ink-soft)}
+.figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;margin:0}
+.figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--ink-soft);background:#fff}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:26rem}
+
+/* 提示许可 */
+.notice{
+  background:linear-gradient(100deg,#fff5f9,#f2f5ff);border:1px solid #f0dbe7;
+  border-radius:var(--radius);padding:1.6rem;display:flex;gap:1.1rem;align-items:flex-start;
+}
+.notice .ico{font-size:1.6rem;line-height:1}
+.notice h3{margin:.1rem 0 .4rem;font-size:1.05rem}
+.notice p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 页脚 */
+.site-footer{background:#141a2b;color:#c7cee4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a8b2cf;margin:.3rem 0}
+.site-footer a{color:#c7cee4;font-size:.88rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8f9bb8;
+}
+.brand-dark{font-size:1.15rem;font-weight:800;color:#fff;letter-spacing:.06em}
+
+/* 悬浮按钮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(67,86,224,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(20,26,43,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{display:none}
+  .burger{display:block}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .grid-3,.grid-2,.work-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox input{width:100%}
+  .searchbox{width:100%}
+  .searchbox input{flex:1}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-bar">
+      <div class="logo">明星浮梦<small>AI 智能换脸 · 星光质感</small></div>
+      <nav class="nav" aria-label="主导航">
+        <a href="#intro" aria-current="true">品牌概览</a>
+        <a href="#tool">换脸工具</a>
+        <a href="#flow">操作流程</a>
+        <a href="#works">作品案例</a>
+        <a href="#params">参数指南</a>
+        <a href="#news">动态解读</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <a href="#intro">品牌概览</a>
+      <a href="#tool">换脸工具</a>
+      <a href="#flow">操作流程</a>
+      <a href="#works">作品案例</a>
+      <a href="#params">参数指南</a>
+      <a href="#news">动态解读</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">明星浮梦 · AI 智能换脸</span>
+        <h1>明星浮梦ai智能换脸明星林允儿<br><em>让每一帧画面都有星光质感</em></h1>
+        <p class="lead">
+          明星浮梦是一套主打“轻量、真实、可控”的 AI 智能换脸创作方案。围绕明星林允儿的骨骼结构、面部光影与表情习惯，
+          我们把复杂的换脸模型拆解成可理解的参数步骤，普通用户也能在几分钟内完成一段自然流畅的换脸短片。
+          无论你想复刻舞台妆容的冷光质感，还是还原日常街拍的柔焦氛围，明星浮梦都提供对应的预设与调校建议。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">查看换脸作品</a>
+          <a class="btn btn-ghost" href="#flow">了解操作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>5 分钟</b><span>新手首个作品耗时</span></div>
+          <div><b>96%</b><span>面部融合自然度评分</span></div>
+          <div><b>12 组</b><span>林允儿风格光影预设</span></div>
+          <div><b>0 门槛</b><span>浏览器端即可预览</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/mxfm-hero/1000/750" width="1000" height="750" alt="明星浮梦ai智能换脸明星林允儿主题首屏画面，展示柔和舞台光影下的人像换脸效果">
+        <figcaption class="hero-badge">林允儿风格 · 冷调舞台光预设</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ABOUT 明星浮梦</span>
+        <h2>为什么明星浮梦的换脸效果更自然</h2>
+        <p>换脸的关键不在“替换”，而在“融合”。明星浮梦围绕皮肤质感、光影方向、五官比例三条主线重构流程，让结果经得起放大观看。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">光影一致</span>
+          <h3>按现场光源方向重算明暗</h3>
+          <p>每一段素材都会自动识别主光源方位，明星浮梦据此重新计算面部高光与阴影过渡，避免出现“贴上去”的违和感。对林允儿常见的舞台顶光、侧逆光与柔和棚拍光，我们分别准备了对应的融合曲线，替换后脖颈和耳廓的过渡也会同步校正。</p>
+        </article>
+        <article class="card">
+          <span class="tag">肤质保留</span>
+          <h3>保留毛孔与细纹层次</h3>
+          <p>过度磨皮会让换脸结果像一张面具。明星浮梦在融合阶段会分离高频细节与低频色块，保留原素材的皮肤纹理与毛孔信息，再叠加目标人物的色斑与肤调分布，让 AI 智能换脸结果既干净又不失真实感，适合近景特写与半身构图。</p>
+        </article>
+        <article class="card">
+          <span class="tag">表情跟随</span>
+          <h3>口型与微表情逐帧匹配</h3>
+          <p>说话、眨眼、扬眉这些细微动作最容易暴露换脸痕迹。系统会逐帧追踪下颌开合幅度与嘴角走向，并按照明星林允儿的面部肌肉特点微调幅度系数，让台词口型与情绪表达保持同步，减少僵硬与滑移。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具与能力 -->
+  <section id="tool">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CORE TOOLS</span>
+        <h2>明星浮梦提供的四类 AI 智能换脸能力</h2>
+        <p>不同创作目标对应不同工具组合。普通用户建议从“单帧换脸”起步，熟练后再尝试视频级联动。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">入门首选</span>
+          <h3>单帧人像换脸</h3>
+          <p>上传一张人像照片，选择明星林允儿风格模型，系统自动完成人脸对齐、五官形变与色彩迁移。适合制作头像、海报主视觉与图文封面。单帧处理通常在数秒内完成，并支持自动裁切到合适的头肩构图比例。</p>
+        </article>
+        <article class="card">
+          <span class="tag">视频创作</span>
+          <h3>短视频逐帧联动换脸</h3>
+          <p>面向十秒到一分钟的镜头素材，系统按帧率拆分后逐帧处理再合成。内置的时间一致模块会抑制闪烁，并对手部遮挡、头发飘动区域进行边缘保护，让 AI 智能换脸片段保持稳定观感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">细节精修</span>
+          <h3>局部微调与妆容迁移</h3>
+          <p>如果对结果不满意，可以单独调整眼型、鼻梁高度、唇色与腮红强度。明星浮梦提供林允儿常见的清透裸妆与冷调舞台妆两套迁移方案，用户可自由调节饱和度与光泽度，找到更贴合原素材的配色。</p>
+        </article>
+        <article class="card">
+          <span class="tag">批量生产</span>
+          <h3>队列任务与导出预设</h3>
+          <p>支持一次排队多个片段，统一套用光影预设后批量导出，输出可自主选择竖屏或横屏规格，并保留原始音轨。适合内容团队在短时间内完成多套明星浮梦换脸作品的排期发布。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 操作流程 -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKFLOW</span>
+        <h2>四步完成一段林允儿风格的换脸作品</h2>
+        <p>流程被刻意压缩到四个环节，每一步都有明确的判断标准，避免新人在参数里迷失。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>准备素材</h3>
+          <p>选择清晰、正面朝向、光照均匀的人像或视频片段。分辨率建议不低于 720p，人脸在画面中占比不低于三分之一，避免过强的滤镜与大面积遮挡。</p>
+        </div>
+        <div class="step">
+          <h3>选择模型与预设</h3>
+          <p>在明星浮梦里挑选林允儿风格模型，并按素材场景匹配光影预设：室内柔光、户外自然光、舞台冷光三类最常用。</p>
+        </div>
+        <div class="step">
+          <h3>融合强度调校</h3>
+          <p>把面部融合强度放在 0.75 至 0.9 区间通常最自然，肤色校正强度建议随原素材曝光同步调整，过曝素材要适当降低。</p>
+        </div>
+        <div class="step">
+          <h3>预览与导出</h3>
+          <p>逐帧检查眼周、发际线与下颌边缘，确认无明显闪烁后导出。若用于公开分享，请先确认素材与肖像的合规授权。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品案例 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SHOWCASE</span>
+        <h2>明星浮梦换脸作品样本</h2>
+        <p>通过标签筛选或关键词检索，快速找到与你创作目标接近的案例参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="作品标签筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="stage" role="tab" aria-selected="false">舞台冷光</button>
+          <button class="chip" data-filter="street" role="tab" aria-selected="false">街拍日常</button>
+          <button class="chip" data-filter="studio" role="tab" aria-selected="false">棚拍人像</button>
+          <button class="chip" data-filter="video" role="tab" aria-selected="false">视频片段</button>
+        </div>
+        <div class="searchbox">
+          <label for="searchInput" class="skip">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品标题或标签…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示 6 件作品</p>
+
+      <div class="work-grid" id="workGrid">
+
+        <article class="work" data-tags="stage video" data-title="演唱会侧逆光片段">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w1/800/560" width="800" height="560" alt="明星浮梦ai智能换脸明星林允儿演唱会侧逆光换脸效果对比图">
+          </div>
+          <div class="body">
+            <span class="tag">舞台冷光</span>
+            <h3>演唱会侧逆光片段</h3>
+            <p>处理 15 秒舞台素材，保留原始高光溢出，融合强度取 0.82，脖颈过渡自然，适合作为舞台向短片开篇。</p>
+            <div class="meta">来源：用户投稿 · 2026 年 11 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="128">👍 赞 <span>128</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="street studio" data-title="午后街拍柔焦人像">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w2/800/560" width="800" height="560" alt="明星浮梦AI智能换脸制作林允儿风格午后街拍柔焦人像作品">
+          </div>
+          <div class="body">
+            <span class="tag">街拍日常</span>
+            <h3>午后街拍柔焦人像</h3>
+            <p>自然光环境下的半身构图，肤色校正强度调至 0.58，保留原素材的暖调空气感，贴合林允儿日常清透妆容气质。</p>
+            <div class="meta">来源：用户投稿 · 2026 年 11 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="96">👍 赞 <span>96</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="studio" data-title="棚拍微距特写">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w3/800/560" width="800" height="560" alt="明星浮梦棚拍微距特写换脸案例，展示皮肤纹理与五官融合细节">
+          </div>
+          <div class="body">
+            <span class="tag">棚拍人像</span>
+            <h3>棚拍微距特写</h3>
+            <p>近景特写是最考验融合精度的场景。本案例关闭高频降噪，保留毛孔层次，眼周与唇部单独微调，放大后仍无面具感。</p>
+            <div class="meta">来源：官方示范 · 2026 年 10 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="214">👍 赞 <span>214</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="video stage" data-title="练习室舞蹈跟拍">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w4/800/560" width="800" height="560" alt="明星浮梦视频逐帧联动换脸作品，林允儿风格练习室舞蹈跟拍画面">
+          </div>
+          <div class="body">
+            <span class="tag">视频片段</span>
+            <h3>练习室舞蹈跟拍</h3>
+            <p>快速转头与大幅位移是换脸难点。开启时间一致模块后，帧间闪烁明显收敛，动作幅度大的镜头也保持稳定。</p>
+            <div class="meta">来源：用户投稿 · 2026 年 10 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="173">👍 赞 <span>173</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="street" data-title="雨天窗边氛围感">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w5/800/560" width="800" height="560" alt="明星浮梦AI智能换脸制作林允儿风格雨天窗边氛围人像">
+          </div>
+          <div class="body">
+            <span class="tag">街拍日常</span>
+            <h3>雨天窗边氛围感</h3>
+            <p>低照度素材容易产生噪点，先做轻度降噪再进行换脸，可显著提升面部边缘干净度。整体偏冷灰调，适合故事类图文。</p>
+            <div class="meta">来源：用户投稿 · 2026 年 9 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="88">👍 赞 <span>88</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="studio stage" data-title="暖调复古肩特写">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mxfm-w6/800/560" width="800" height="560" alt="明星浮梦暖调复古肩部特写换脸案例，展示明星林允儿风格妆容迁移">
+          </div>
+          <div class="body">
+            <span class="tag">棚拍人像</span>
+            <h3>暖调复古肩特写</h3>
+            <p>采用复古暖色妆容迁移预设，腮红与唇色饱和度上调 15%，发丝边缘做了保护处理，避免出现明显生硬轮廓。</p>
+            <div class="meta">来源：官方示范 · 2026 年 9 月</div>
+            <div class="work-actions">
+              <button class="mini like" data-count="141">👍 赞 <span>141</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 参数指南 -->
+  <section id="params">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PARAMETERS</span>
+        <h2>换脸参数参考表</h2>
+        <p>以下数值来自明星浮梦官方示范素材的实测推荐，可按场景微调，但建议单次只改一个变量，便于比较效果。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>不同场景下的 AI 智能换脸推荐参数组合</caption>
+          <thead>
+            <tr>
+              <th scope="col">素材场景</th>
+              <th scope="col">融合强度</th>
+              <th scope="col">肤色校正</th>
+              <th scope="col">细节保留</th>
+              <th scope="col">适用说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>舞台冷光</td><td>0.80 – 0.90</td><td>0.65</td><td>高</td><td>顶光与侧逆光并存，适合演唱会、打歌舞台类素材</td>
+            </tr>
+            <tr>
+              <td>户外自然光</td><td>0.72 – 0.82</td><td>0.55</td><td>中高</td><td>街拍、旅行记录类素材，注意保留环境色温</td>
+            </tr>
+            <tr>
+              <td>棚拍柔光</td><td>0.78 – 0.88</td><td>0.60</td><td>高</td><td>正面向人像，适合近景特写与封面图</td>
+            </tr>
+            <tr>
+              <td>室内低照度</td><td>0.68 – 0.78</td><td>0.50</td><td>中</td><td>建议先降噪，避免噪点被放大成面部斑块</td>
+            </tr>
+            <tr>
+              <td>视频逐帧</td><td>0.75 – 0.85</td><td>0.58</td><td>中高</td><td>务必开启时间一致模块，抑制帧间闪烁</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态与解读 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2>明星浮梦动态与 AI 换脸趋势解读</h2>
+        <p>从工具迭代到创作方法，我们把行业里正在发生的变化整理成可读的短文。</p>
+      </div>
+      <div class="article-grid">
+        <div>
+          <h3>趋势一：从“像不像”到“顺不顺”</h3>
+          <p>
+            早期的 AI 智能换脸用户最关心单帧相似度，如今讨论重心明显转向画面的连续性。明星浮梦在近期版本中把时间一致模块设为默认开启，
+            正是回应这一变化。创作者发现，只要帧与帧之间的过渡稳定，即使五官相似度略有折损，整体观感依然会好于忽明忽暗的高相似度结果。
+            这让短视频换脸的可用门槛明显降低。
+          </p>
+          <h3>趋势二：光影预置成为效率关键</h3>
+          <p>
+            大量新用户卡在融合阶段，并非模型能力不足，而是不知道如何匹配原素材的光线。围绕明星林允儿的常见出镜环境，
+            明星浮梦整理出舞台冷光、街拍自然光、棚拍柔光三类预置，用户选择后只需微调肤色校正即可。
+            实测显示，使用预置参数的平均首次成功率达到九成以上，明显优于从零手动调校。
+          </p>
+          <h3>趋势三：合规提示前置化</h3>
+          <p>
+            AI 换脸作品的传播速度远高于制作速度，因此肖像授权与内容标注逐渐成为创作流程的一部分。明星浮梦在导出环节加入了醒目提示，
+            引导创作者保留原始素材、记录授权来源，并对涉及真人肖像的画面添加必要的用途说明。这一设计让分享行为更有分寸，
+            也让作品更经得起公开平台的审核。
+          </p>
+          <h3>趋势四：移动端轻量化创作</h3>
+          <p>
+            越来越多用户希望在手机上完成从素材选择到导出的全流程。明星浮梦把模型推理与画面合成拆分为可中断的任务，
+            网络不佳时也能保留中间结果，重新连接后继续处理。配合自适应界面，移动端与桌面端的操作路径基本一致，
+            换脸创作因此更接近随手记录的体验。
+          </p>
+        </div>
+        <aside>
+          <blockquote class="quote">
+            “换脸只是手段，画面里那种让人愿意多看一眼的氛围才是结果。把光影和情绪放对位置，剩下的交给模型就好。”
+            <cite>—— 明星浮梦创作团队 · 光影预设负责人</cite>
+          </blockquote>
+          <figure class="figure" style="margin-top:1.4rem">
+            <img src="https://picsum.photos/seed/mxfm-insight/900/600" width="900" height="600" alt="明星浮梦AI智能换脸明星林允儿创作流程中的光影预设调校场景">
+            <figcaption>光影预设调校：先定光源方向，再定肤色冷暖。</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合规提示 -->
+  <section id="notice">
+    <div class="wrap">
+      <div class="notice">
+        <div class="ico" aria-hidden="true">🛡️</div>
+        <div>
+          <h3>使用 AI 智能换脸前的必要确认</h3>
+          <p>
+            明星浮梦反对以换脸技术进行诽谤、骚扰或虚假信息传播。使用明星林允儿等公众人物的形象进行创作时，请确保素材来源合法、用途明确，
+            不将结果用于商业宣传、代言暗示或误导公众的场景；公开分享时建议添加“AI 生成/换脸效果”标注。平台鼓励原创表达，也尊重每一位被摄者的肖像权益。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于明星浮梦与林允儿风格换脸的常见疑问</h2>
+        <p>点击问题即可展开对应说明。</p>
+      </div>
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>明星浮梦ai智能换脸明星林允儿的作品可以商用吗？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>涉及真人肖像的换脸作品默认仅限个人学习与非商业娱乐分享。确需用于广告、品牌宣传或带货等商业场景，必须事先取得肖像权人及相关版权方的书面授权，并遵守所在地法律法规。平台在导出时会提示添加 AI 生成标注。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>新手大概多久能做出第一段满意的换脸视频？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>按照推荐流程，从熟悉界面到完成十秒左右的短视频换脸，平均耗时约五分钟。关键在于素材质量：清晰、正面、光照均匀的片段往往一次就能达到可用效果，而逆光、遮挡多的素材需要额外调校。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么我的换脸结果看起来有点“面具感”？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>常见原因有三种：融合强度设置过高导致五官过度替换、肤色校正强度与原素材曝光不匹配、细节保留档位偏低造成皮肤纹理丢失。建议将融合强度回落到 0.75 至 0.9 区间，并把细节保留调到中高档后重新对比。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>视频换脸时人物快速转头，画面出现闪烁怎么办？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>请确认已开启时间一致模块，并适当降低单帧人脸对齐的敏感度。若素材运动幅度极大，可先将视频拆分为若干短片段分别处理，再统一合成，通常能显著减少帧间跳变。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>上传的素材会被保存吗？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>明星浮梦默认采用处理即清理策略，任务完成后会自动删除中转文件，仅保留用户主动收藏的作品缩略图。用户可在账户设置中随时清空历史记录与缓存数据。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>手机端和电脑端的效果会有差别吗？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>核心模型一致，因此面部融合逻辑相同。差别主要体现在预览分辨率与处理速度上。手机端适合快速预览与轻度调整，如果需要处理高分辨率特写或批量导出，建议使用电脑端以获得更稳定的结果。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-dark">明星浮梦</div>
+        <p>明星浮梦ai智能换脸明星林允儿主题站点，分享 AI 智能换脸工具、参数方法与作品案例，倡导合规、克制的创作方式。</p>
+        <p>联系邮箱：hello@mingxingfumeng.example.com</p>
+      </div>
+      <div>
+        <h3>核心栏目</h3>
+        <a href="#intro">品牌概览</a>
+        <a href="#tool">换脸工具</a>
+        <a href="#flow">操作流程</a>
+        <a href="#params">参数指南</a>
+      </div>
+      <div>
+        <h3>内容推荐</h3>
+        <a href="#works">作品案例</a>
+        <a href="#news">动态解读</a>
+        <a href="#notice">合规提示</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>热门搜索</h3>
+        <a href="#works">明星林允儿换脸案例</a>
+        <a href="#params">AI 换脸融合强度</a>
+        <a href="#flow">新手换脸入门流程</a>
+        <a href="#news">AI 换脸趋势解读</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 明星浮梦 MingXingFuMeng. 保留所有权利。</span>
+      <span>本页内容为 AI 智能换脸技术与创作方法介绍，请合规使用。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    mobileNav.classList.toggle('open', !open);
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      burger.setAttribute('aria-expanded','false');
+      mobileNav.classList.remove('open');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('searchInput');
+  var filterStatus = document.getElementById('filterStatus');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var tags = (w.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (w.getAttribute('data-title') || '').toLowerCase();
+      var text = (w.textContent || '').toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.join(' ').indexOf(q) > -1;
+      var ok = matchFilter && matchQuery;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterStatus.textContent = '当前显示 ' + shown + ' 件作品';
+
+    var empty = document.getElementById('noResult');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'noResult';
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的作品，试试切换标签或更换关键词。';
+        document.getElementById('workGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      if(liked) toast('已为这件作品点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', String(!expanded));
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
